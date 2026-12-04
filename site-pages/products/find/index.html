@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#050607">
-<meta name="description" content="NOBAD Find for Windows: private, offline search for your own files. Find them by name, by the words inside, by meaning, and photos by what's in them. Nothing leaves your PC: no account, no telemetry, an encrypted index. NOBAD: Software with a point of view.">
+<meta name="description" content="NOBAD Find for Windows: private, offline file search with measured model suggestions, Quiet/Balanced/Fast performance and optional browser search. Nothing leaves your PC.">
 <meta property="og:title" content="NOBAD Find · NOBAD — Software with a point of view.">
-<meta property="og:description" content="NOBAD Find for Windows: private, offline search for your own files. Find them by name, by the words inside, by meaning, and photos by what's in them. Nothing leaves your PC: no account, no telemetry, an encrypted index. NOBAD: Software with a point of view.">
+<meta property="og:description" content="NOBAD Find for Windows: private, offline file search with measured model suggestions, Quiet/Balanced/Fast performance and optional browser search. Nothing leaves your PC.">
 <meta property="og:type" content="product">
 <meta property="og:url" content="https://nobad-platform.nobad-studio.workers.dev/products/find/">
 <meta property="og:image" content="https://nobad-platform.nobad-studio.workers.dev/assets/og-image.png">
@@ -39,13 +39,13 @@
       <span class="p-kicker"><i aria-hidden="true"></i>NOBAD Find · {{FIND_KICKER}}</span>
       <h1><span>NOBAD</span><span class="p-acc">Find</span></h1>
       <p class="p-value">Find any file on your PC. Nothing leaves it.</p>
-      <p class="p-sub">Private, offline search for your own files on Windows: by name, by the words inside, by meaning, and photos by what's in them. Just ask, the way you'd say it.</p>
+      <p class="p-sub">Private, offline search for your own files on Windows: by name, by the words inside, by meaning, and photos by what's in them. Optionally search browser history, bookmarks, downloads and saved-login names too (Firefox: site only). Just ask, the way you'd say it.</p>
       <div class="p-cta">
         <a class="p-btn" href="#download">Download for Windows <span aria-hidden="true">↓</span></a>
         <a class="p-btn ghost" href="#privacy">How it stays private</a>
       </div>
       <dl class="p-facts" aria-label="At a glance">
-        <div><dt>Platform</dt><dd>Windows 10 &amp; 11</dd></div>
+        <div><dt>Platform</dt><dd>Windows 10 1809+ &amp; 11</dd></div>
         <div><dt>Works</dt><dd>Offline</dd></div>
         <div><dt>Account</dt><dd>None</dd></div>
         <div><dt>Licence</dt><dd>MIT · open source</dd></div>
@@ -68,7 +68,7 @@
     </div>
   </div>
 </header>
-<div class="p-drift" aria-hidden="true"><div class="p-drift-row"><span>By name · Words inside · By meaning · Photos by what's in them · Offline OCR · </span><span>By name · Words inside · By meaning · Photos by what's in them · Offline OCR · </span></div><div class="p-drift-row"><span>Nothing leaves your PC · No account · No telemetry · Encrypted index · Never admin · </span><span>Nothing leaves your PC · No account · No telemetry · Encrypted index · Never admin · </span></div></div>
+<div class="p-drift" aria-hidden="true"><div class="p-drift-row"><span>By name · Words inside · By meaning · Photos by what's in them · Browser search · Offline OCR · </span><span>By name · Words inside · By meaning · Photos by what's in them · Browser search · Offline OCR · </span></div><div class="p-drift-row"><span>Nothing leaves your PC · No account · No telemetry · Encrypted index · Never admin · </span><span>Nothing leaves your PC · No account · No telemetry · Encrypted index · Never admin · </span></div></div>
 
 <section class="p-sec" id="pillars" aria-labelledby="pillarsTitle">
   <div class="p-wrap">
@@ -118,7 +118,8 @@
       <article class="p-feat"><span class="k">Content</span><h3>The words inside</h3><p>Documents, PDFs, Office and ODF files, EPUB, code, notes and e-mail files (.eml, .mbox).</p></article>
       <article class="p-feat"><span class="k">Meaning</span><h3>By meaning</h3><p>Find a file by what it's about, not only its exact words. Optional local models from 23 MB; Settings → Models recommends one for your PC.</p></article>
       <article class="p-feat"><span class="k">Photos</span><h3>What's in a photo</h3><p>Search your photos by what they show. An optional local image model (211 or 481 MB), downloaded once.</p></article>
-      <article class="p-feat p-hot"><span class="k">Talk</span><h3>Talk about a photo</h3><p>Ask what a photo shows or what's written on it, or compare two. An optional small vision model (520 MB) answers on this PC, word by word. Nothing downloads until you say so.</p></article>
+      <article class="p-feat p-hot"><span class="k">Talk</span><h3>Talk about a photo</h3><p>Ask what a photo shows or what's written on it, or compare two. SmolVLM2 (520 MB) or Qwen3-VL 2B (1,481 MB) answers on this PC. Nothing downloads until you say so.</p></article>
+      <article class="p-feat"><span class="k">Browser</span><h3>Search your browsers</h3><p>Optional and off by default: history, bookmarks, downloads and saved-login site and user names where supported (Firefox: site only), never passwords.</p></article>
       <article class="p-feat"><span class="k">OCR</span><h3>Words in pictures</h3><p>Text in photos, screenshots and scanned PDFs is read with Windows' built-in OCR, offline.</p></article>
       <article class="p-feat"><span class="k">Ask</span><h3>Plain questions</h3><p>"2 boys in an image in downloads", "list all pdf here", "pdf in D:\Work bigger than 1 mb", "newest": kinds, dates, sizes, folders and order, in words.</p></article>
       <article class="p-feat"><span class="k">Filter</span><h3>Filter bar</h3><p>Narrow the results by kind, date, size and folder, and choose the order.</p></article>
@@ -126,7 +127,7 @@
       <article class="p-feat"><span class="k">Preview</span><h3>Previews in results</h3><p>Thumbnails in the results, so you can tell at a glance which file is the one.</p></article>
       <article class="p-feat"><span class="k">Drives</span><h3>USB and network drives</h3><p>Optionally index USB and external drives and network drives, as well as your own folders.</p></article>
       <article class="p-feat"><span class="k">Windows</span><h3>Instead of Windows Search</h3><p>One click to use NOBAD Find instead. Windows asks once; one click back restores Windows Search.</p></article>
-      <article class="p-feat"><span class="k">Smart</span><h3>Steps aside, smartly</h3><p>It checks every two seconds how much of your PC is free. A game alone doesn't stop it: it pauses only when the PC is really busy, and it remembers which apps need room.</p></article>
+      <article class="p-feat"><span class="k">Smart</span><h3>Quiet, Balanced or Fast</h3><p>Choose how hard it works. It checks memory, disk, power, heat and other apps, then says why it is stepping down or pausing.</p></article>
       <article class="p-feat"><span class="k">Open</span><h3>Shows you everything</h3><p>The Indexing page shows each step with time left, how much CPU, memory, disk and graphics NOBAD Find itself uses, its models, and why it works at the speed it does.</p></article>
       <article class="p-feat p-hot"><span class="k">Launch</span><h3>Windows settings and apps</h3><p>Type "open bluetooth", "battery percentage", "edit environment variables" or an app's name: about 1,400 Windows settings, Control Panel items and your apps, opened from the results.</p></article>
       <article class="p-feat"><span class="k">Code</span><h3>Code and keys</h3><p>"python" finds Python files, "c# code" C# files, about 60 languages in all. Keys, tokens and IDs are found inside files, even as part of a longer string.</p></article>
@@ -141,7 +142,8 @@
       <article class="p-feat"><span class="k">Window</span><h3>A native window</h3><p>Drawn natively instead of a web page: about 130-170 MB in one process, where the old window used about 465 MB in seven (on the reference PC).</p></article>
       <article class="p-feat"><span class="k">Guess</span><h3>Best guess and suggestions</h3><p>When it's sure, the best match comes first and Enter opens it. Suggestions come from your own past searches and file names, kept only on this PC.</p></article>
       <article class="p-feat"><span class="k">Hindi</span><h3>Hindi and Hinglish</h3><p>Ask in Hindi or mixed Hindi and English, and find Hindi files by meaning with an optional multilingual model.</p></article>
-      <article class="p-feat"><span class="k">Models</span><h3>Models picked for your PC</h3><p>Settings → Models looks at your memory, cores, graphics and languages and recommends Light, Balanced or Best, with each model's size, memory and licence.</p></article>
+      <article class="p-feat"><span class="k">Models</span><h3>Measured models for your PC</h3><p>Recommendations use measured results from similar hardware, not guesses. See the cost before choosing a heavier model.</p></article>
+      <article class="p-feat"><span class="k">Looks</span><h3>Three window styles</h3><p>Choose Classic, Minimal ice or Nocturne, with see-through Windows 11 glass when Transparency effects are on.</p></article>
       <article class="p-feat"><span class="k">Fast</span><h3>Fast on a big index</h3><p>On a million-file index, short searches take under 25 ms a keystroke on the reference PC, and an older search stops as soon as you type the next letter.</p></article>
     </div>
   </div>
@@ -150,18 +152,19 @@
 <section class="p-sec" id="all-features" aria-labelledby="allFeaturesTitle">
   <div class="p-wrap">
     <p class="p-label">Full feature list</p>
-    <div class="p-head"><h2 id="allFeaturesTitle">Every feature, in detail.</h2><p>All 65 features of NOBAD Find 1.1.0, grouped by what they do. Optional ones are off until you switch them on; figures were measured on the reference PC.</p></div>
+    <div class="p-head"><h2 id="allFeaturesTitle">Every feature, in detail.</h2><p>The complete feature list for NOBAD Find 1.2.0, grouped by what they do. Optional ones are off until you switch them on; measurements are available only for the reference PC.</p></div>
     <div class="p-cats">
       <section class="p-cat" aria-labelledby="fl1">
-        <header><span class="p-cat-n">01</span><h3 id="fl1">Search</h3><span class="p-cat-c">8 features</span></header>
+        <header><span class="p-cat-n">01</span><h3 id="fl1">Search</h3><span class="p-cat-c">9 features</span></header>
         <ul>
           <li><b>File and folder names</b><span>Any part of a name, across your profile and every fixed drive, as you type.</span></li>
           <li><b>The words inside files</b><span>Word, ODF and RTF documents, spreadsheets, slides, PDFs, EPUB, code, notes and e-mail files (.eml, .mbox). Word forms match: “landlords” finds “landlord”.</span></li>
           <li><b>Search by meaning</b><span>Optional. “rent” finds “lease agreement”, and “power bill” finds electricity-bill-march.pdf.</span></li>
-          <li><b>Photos by what they show</b><span>Optional. “dog on a beach” finds IMG_0042.jpg, even with no words in it. Photos that only may match come after the sure ones, marked as such.</span></li>
+          <li><b>Photos by what they show</b><span>Optional. “dog on a beach” finds IMG_0042.jpg, even with no words in it. One-word searches are more selective about unrelated photos; on the photo test set, unrelated results in the top 10 fell from 6.7 to 0.7.</span></li>
           <li><b>Talk about a photo</b><span>Optional. On a photo's detail pane: describe it, ask about it or compare two. “What’s written here?” shows the text Windows OCR read first. SmolVLM2 (520 MB) or, for deeper answers, Qwen3-VL 2B (1,481 MB) run on this PC with the llama.cpp runtime. A kept description makes the photo findable by its words.</span></li>
           <li><b>Words in pictures</b><span>Screenshots, photos of documents and scanned PDFs are read with Windows’ built-in OCR, offline.</span></li>
           <li><b>Every Windows setting</b><span>About 1,400 settings from Windows’ own catalog in your language (“battery percentage”, “edit environment variables”), opened from the results.</span></li>
+          <li><b>Settings &amp; apps filter</b><span>Show only Windows settings pages, tools and installed apps that match; apps without a Start menu entry can be found too.</span></li>
           <li><b>Why it matched</b><span>Every result says why it was found: its name, its text, its meaning or a filter.</span></li>
         </ul>
       </section>
@@ -188,7 +191,7 @@
         </ul>
       </section>
       <section class="p-cat" aria-labelledby="fl4">
-        <header><span class="p-cat-n">04</span><h3 id="fl4">Window and keyboard</h3><span class="p-cat-c">9 features</span></header>
+        <header><span class="p-cat-n">04</span><h3 id="fl4">Window and keyboard</h3><span class="p-cat-c">10 features</span></header>
         <ul>
           <li><b>A native window</b><span>About 130-170 MB in one process; the old web window used about 465 MB in seven (reference PC).</span></li>
           <li><b>Win+Shift+F</b><span>Opens NOBAD Find from anywhere. If a combination is taken on your PC, it picks the next free one and says so.</span></li>
@@ -199,62 +202,78 @@
           <li><b>Previews and Open with</b><span>Thumbnails in the results, and “Open with” for any result.</span></li>
           <li><b>Notification-area icon</b><span>Open, pause for an hour, Settings, Index and Quit. It can be switched off.</span></li>
           <li><b>Stays ready</b><span>Closing the window keeps NOBAD Find in the notification area, so the shortcut works. Turn that off to quit completely.</span></li>
+          <li><b>Three window styles</b><span>Choose Classic, Minimal ice or Nocturne. Menus use frosted glass; Windows 11 Acrylic follows your Transparency effects setting.</span></li>
         </ul>
       </section>
       <section class="p-cat" aria-labelledby="fl5">
-        <header><span class="p-cat-n">05</span><h3 id="fl5">Indexing and performance</h3><span class="p-cat-c">14 features</span></header>
+        <header><span class="p-cat-n">05</span><h3 id="fl5">Indexing and performance</h3><span class="p-cat-c">16 features</span></header>
         <ul>
           <li><b>Always current</b><span>Folder-change notifications put new, changed and deleted files in the index within seconds.</span></li>
           <li><b>New files first</b><span>A new download, a saved photo or a changed file goes before everything else; in your own folders it is read within moments.</span></li>
-          <li><b>Boost</b><span>Optional. Every processor thread for reading, photos and meaning, even while you use the PC.</span></li>
+          <li><b>Performance goals</b><span>Quiet, Balanced or Fast. Fast uses every indexing thread; Quiet steps down earlier and keeps background work off the graphics card.</span></li>
           <li><b>Safety net</b><span>On by default. Even at Boost it works gently when other apps need the processor, uses one worker when memory gets tight, and pauses before the PC struggles.</span></li>
           <li><b>Settings apply at once</b><span>Workers, Boost, the safety net and every switch take effect the moment you change them.</span></li>
           <li><b>Your folders first</b><span>Downloads, Desktop, Documents, Pictures, Videos, Music and OneDrive are read, looked at and understood before the rest of the PC.</span></li>
           <li><b>Photos while it works</b><span>Names, text, scans, meaning and photos take turns, and a photo search in a folder looks at that folder’s photos first.</span></li>
-          <li><b>Steps aside, and says why</b><span>Every two seconds it checks how free the PC is and works at full speed, gently, lightly or not at all, with a one-line reason.</span></li>
+          <li><b>Steps aside, and says why</b><span>Every two seconds it checks memory, disk, power, heat and other apps, then works at full speed, gently, lightly or not at all, with a one-line reason.</span></li>
           <li><b>Pauses when it should</b><span>On battery, during presentations and calls, when an app stops responding or memory runs low. A game alone doesn’t stop it.</span></li>
           <li><b>Remembers busy apps</b><span>Apps that lagged get room next time, remembered by program name only.</span></li>
           <li><b>Contained workers</b><span>Low CPU, memory and disk priority, efficiency mode when the PC is busy, a hard memory limit and a watchdog. Quitting ends every worker.</span></li>
           <li><b>Fast on a big index</b><span>Under 25 ms a keystroke on a million-file index (reference PC); an older search stops as soon as you type the next letter.</span></li>
           <li><b>Light on memory</b><span>About 35 MB for the main process when idle, and about 17 MB in use while the window is closed.</span></li>
           <li><b>Indexing page</b><span>Each step as a card with its progress and time left, NOBAD Find’s own CPU, memory, disk and graphics use, every model and every decision, and each of its processes named and explained with its own CPU and memory.</span></li>
+          <li><b>Fresh index counts</b><span>Index and phase totals refresh in the background. Opening Index, Models or What to index no longer makes a search wait for a large count.</span></li>
+          <li><b>Stored on this PC</b><span>See disk use for the index, models, runtimes and temporary files, with a shortcut to free model space.</span></li>
         </ul>
       </section>
       <section class="p-cat" aria-labelledby="fl6">
-        <header><span class="p-cat-n">06</span><h3 id="fl6">Models</h3><span class="p-cat-c">8 features</span></header>
+        <header><span class="p-cat-n">06</span><h3 id="fl6">Models</h3><span class="p-cat-c">10 features</span></header>
         <ul>
-          <li><b>Recommended for your PC</b><span>Settings → Models looks at memory, cores, graphics card, disk and Windows languages and suggests Light, Balanced or Best.</span></li>
+          <li><b>Recommended for your PC</b><span>Settings → Models compares your hardware with measured runs and labels each model Suggested for this PC, Available upgrade, Lighter option, Not recommended or Not measured.</span></li>
           <li><b>Meaning models</b><span>all-MiniLM-L6-v2 (23 MB), GTE small (33 MB), BGE base (106 MB), multilingual-e5 small and base (129 / 282 MB). MIT or Apache-2.0.</span></li>
           <li><b>Photo models</b><span>SigLIP base (211 MB) and SigLIP 2 base (481 MB), Apache-2.0.</span></li>
           <li><b>Your OK first</b><span>Nothing downloads until you say Download. Each model shows what it improves, its licence, size and memory.</span></li>
-          <li><b>Switch without waiting</b><span>Changing the meaning model rebuilds in the background; search keeps working with the old one until the new one is ready.</span></li>
+          <li><b>Switch without waiting</b><span>Changing the meaning or photo model rebuilds in the background; the old vectors keep serving searches until the replacement is ready.</span></li>
           <li><b>Out of memory when idle</b><span>Models load when you use them and leave memory after a few idle minutes. Keep models loaded keeps them in memory; when memory runs high, the workers restart first.</span></li>
           <li><b>A card for every model</b><span>What it’s for, download size, memory, licence, languages and measured quality, where it comes from and the folder it’s saved in.</span></li>
           <li><b>Asks when a search needs one</b><span>A photo search without the photo model says so, with one button to download it or switch it on.</span></li>
+          <li><b>Measured cost before choosing</b><span>See measured load, answer or search time, peak memory and the time to rebuild your files before using a heavier model.</span></li>
+          <li><b>First-run model setup</b><span>After the first scan, review suggestions and sizes together. One consent starts the selected downloads; Later leaves a reminder.</span></li>
         </ul>
       </section>
       <section class="p-cat" aria-labelledby="fl7">
-        <header><span class="p-cat-n">07</span><h3 id="fl7">Privacy and security</h3><span class="p-cat-c">9 features</span></header>
+        <header><span class="p-cat-n">07</span><h3 id="fl7">Privacy and security</h3><span class="p-cat-c">10 features</span></header>
         <ul>
           <li><b>Nothing leaves your PC</b><span>No account, no cloud, no telemetry.</span></li>
           <li><b>Encrypted index</b><span>A SQLCipher database whose random key is protected by Windows DPAPI for your account on this PC.</span></li>
           <li><b>Runs as you, never as admin</b><span>It refuses to start elevated. Only the Windows Search switch and the optional turbo index ask Windows, each through a helper that accepts fixed words.</span></li>
-          <li><b>Secrets stay unread</b><span>Key files, password stores, browser data, .ssh, wallets: off by default, and only their names even when you switch them on. Other people’s profiles are always out.</span></li>
+          <li><b>Secret files stay names-only</b><span>Key files, password stores, .ssh and wallets are off by default; when enabled, their names only are indexed. Browser data is a separate opt-in and never includes password values.</span></li>
           <li><b>Keys &amp; passwords filter</b><span>While secrets are switched on, Kind → Keys &amp; passwords lists those files by name. Their contents are never read.</span></li>
           <li><b>Your exclusions</b><span>Add folders to Never search; Forget removes a result and keeps it out.</span></li>
           <li><b>Files are untrusted</b><span>Zip-bomb checks, XML without external entities, size limits, separate low-priority readers, Windows’ own image decoders. Nothing is ever run.</span></li>
           <li><b>Search history you control</b><span>Only what you type in NOBAD Find, at most 200, inside the encrypted index; recent searches come from it too, never a plain-text file. Turn it off or clear it any time.</span></li>
-          <li><b>Verified downloads only</b><span>Its only connections: the optional model downloads from Hugging Face (pinned, checked by SHA-256) and the update check on GitHub, which you can turn off.</span></li>
+          <li><b>Verified downloads only</b><span>Optional models from Hugging Face, the pinned talk runtime from GitHub and the daily update check are the only connections. Downloads are consent-based and checked by size and SHA-256.</span></li>
+          <li><b>Logs keep no message text</b><span>The local diagnostic log stores timestamps and severity only, so caller-provided private text cannot be written there.</span></li>
         </ul>
       </section>
       <section class="p-cat" aria-labelledby="fl8">
-        <header><span class="p-cat-n">08</span><h3 id="fl8">Windows</h3><span class="p-cat-c">5 features</span></header>
+        <header><span class="p-cat-n">08</span><h3 id="fl8">Windows</h3><span class="p-cat-c">6 features</span></header>
         <ul>
           <li><b>Instead of Windows Search</b><span>Optional. Turns Windows Search indexing off and saves its start type, restored with one click or on uninstall.</span></li>
           <li><b>Per-user install</b><span>No admin prompt. The installer knows what’s installed: it upgrades, repairs, or asks before going back to an older version.</span></li>
           <li><b>Updates itself</b><span>Settings → About → Updates: once a day or by hand. Install downloads the new version, checks its size and SHA-256, and installs it, with its real progress (MB, speed, time left); your index and settings are kept.</span></li>
+          <li><b>About shows the current version</b><span>After checking for updates, About refreshes the installed version from the running engine instead of showing an older cached value.</span></li>
           <li><b>Optional turbo index</b><span>Reads file names from the drive’s own records through a small helper in Program Files that only your account can start: Windows asks once, when you turn it on, not at every start. Never file contents. Off by default.</span></li>
           <li><b>Open source</b><span>MIT licence, built and published by CI from a tagged commit, with a build attestation for every installer.</span></li>
+        </ul>
+      </section>
+      <section class="p-cat" aria-labelledby="fl9">
+        <header><span class="p-cat-n">09</span><h3 id="fl9">Browser data (optional)</h3><span class="p-cat-c">4 features</span></header>
+        <ul>
+          <li><b>History, bookmarks and downloads</b><span>With your consent, search titles, addresses, visit dates, bookmark folders and download details from Chrome, Edge, Brave, Vivaldi, Opera and Firefox.</span></li>
+          <li><b>Saved-login names only</b><span>If you choose “Also saved logins”, site and user name are searchable where supported (Firefox: site only). Password values are never read, decrypted, stored or shown.</span></li>
+          <li><b>Browser filter and safe opening</b><span>Filter by History and dates, Bookmarks, Saved logins or Downloads. Pages and bookmarks open in your browser; downloads open their file or folder.</span></li>
+          <li><b>Clear it any time</b><span>Browser data stays in the encrypted index. Turn the feature off or choose Clear browser data to remove everything it read.</span></li>
         </ul>
       </section>
     </div>
@@ -312,9 +331,9 @@
       <article class="p-trust-item p-hot"><span class="p-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 8.5 3 3 7-7"/></svg></span><h3>Nothing leaves your PC</h3><p>No account and no telemetry. Searching, reading and OCR all happen on this PC, offline.</p><p class="p-mono" style="margin-top:12px">Open source · MIT</p></article>
       <article class="p-trust-item"><span class="p-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 8.5 3 3 7-7"/></svg></span><h3>Encrypted index</h3><p>The index is encrypted, with a key protected by Windows for your account.</p><p class="p-mono" style="margin-top:12px">SQLCipher · DPAPI</p></article>
       <article class="p-trust-item"><span class="p-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 8.5 3 3 7-7"/></svg></span><h3>Your account, never admin</h3><p>It runs as your normal account and never indexes other people's profiles. Windows and app folders are your choice.</p><p class="p-mono" style="margin-top:12px">No admin rights</p></article>
-      <article class="p-trust-item"><span class="p-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 8.5 3 3 7-7"/></svg></span><h3>Secrets stay out</h3><p>Secret material is never read: .ssh folders, key files, password stores and browser data. Off by default; names only if you switch it on.</p><p class="p-mono" style="margin-top:12px">Unread by design</p></article>
+      <article class="p-trust-item"><span class="p-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 8.5 3 3 7-7"/></svg></span><h3>Secret files stay names-only</h3><p>.ssh folders, key files, password stores and wallets are off by default and names-only when enabled. Browser search is separate and never reads password values.</p><p class="p-mono" style="margin-top:12px">Unread by design</p></article>
     </div>
-    <p class="p-note"><b>Honest note</b><span>NOBAD Find's only internet connections are the optional model downloads from Hugging Face, pinned and checked by SHA-256, each off until you allow it, and the update check on GitHub, which you can turn off in Settings → About. The installer isn't code-signed yet, so Windows SmartScreen warns before it runs.</span></p>
+    <p class="p-note"><b>Honest note</b><span>NOBAD Find's only internet connections are optional model downloads from Hugging Face, the pinned llama.cpp runtime from GitHub when a talk model needs it, and the daily GitHub update check. Downloads need your consent and are checked by size and SHA-256; the update check can be turned off in Settings → About. The installer isn't code-signed yet, so Windows SmartScreen warns before it runs.</span></p>
   </div>
 </section>
 
@@ -333,14 +352,14 @@
     <p class="p-label">Compatibility &amp; disclosure</p>
     <div class="p-head"><h2 id="detailsTitle">The details.</h2><p>What it needs, what it touches and what it connects to. Anything that isn't verified is left out rather than guessed.</p></div>
     <dl class="p-specs">
-      <div><dt>Supported systems</dt><dd>Windows 10 and Windows 11.</dd></div>
+      <div><dt>Supported systems</dt><dd>Windows 10 version 1809 or later and Windows 11.</dd></div>
       <div><dt>Install</dt><dd>A per-user installer for your own account, with no admin prompt. It isn't code-signed yet, so Windows SmartScreen warns: choose <b>More info</b> → <b>Run anyway</b> once the SHA-256 matches.</dd></div>
       <div><dt>What it searches</dt><dd>File names; Windows settings, Control Panel items and your apps; the words inside documents, PDFs, Office and ODF files, EPUB, code, notes and e-mail files (.eml, .mbox); words in photos, screenshots and scanned PDFs through Windows' built-in OCR, offline. Optionally USB and external drives and network drives.</dd></div>
-      <div><dt>Optional models</dt><dd>Search by meaning uses a local model you choose in Settings → Models (23 to 282 MB, downloaded once). Photos by what's in them use a local image model (211 or 393 MB). Nothing downloads until you allow it. Models load when you use them and leave memory after a few idle minutes, unless you choose Keep models loaded.</dd></div>
+      <div><dt>Optional models</dt><dd>Meaning search uses a local model (23 to 282 MB); photo search uses SigLIP (211 MB) or SigLIP 2 (481 MB). Talk about a photo uses SmolVLM2 (520 MB) or Qwen3-VL 2B (1,481 MB). Models download only with your consent and run on this PC.</dd></div>
       <div><dt>Index &amp; encryption</dt><dd>The index stays on this PC, encrypted with SQLCipher. Its key is protected by Windows (DPAPI) for your account.</dd></div>
-      <div><dt>Never read</dt><dd>Other people's profiles are always out. Secret material (.ssh folders, key files, password stores, browser data, wallets) is off by default and, when you switch it on, only its names are indexed. Windows and app folders are your choice in Settings → What to index.</dd></div>
+      <div><dt>Never read</dt><dd>Other people's profiles are always out. Secret material (.ssh folders, key files, password stores and wallets) is off by default and names-only when enabled. Browser data is a separate opt-in: it reads browsing metadata and saved-login site names (plus user names where supported; Firefox: site only), never password values, page contents, cookies or session data.</dd></div>
       <div><dt>Permissions</dt><dd>Runs as your normal account, never as admin. Using it instead of Windows Search takes one click; Windows asks you once, and one click back restores Windows Search. The optional turbo index asks Windows once, when you turn it on (and once after an update that changes its helper).</dd></div>
-      <div><dt>Outbound connections</dt><dd>The optional model downloads from Hugging Face, each pinned and checked by SHA-256 and off until you allow it, and the update check: HTTPS to GitHub for nobad-studio/find once a day (off in Settings → About); nothing about your PC or your files is sent. No account, no telemetry.</dd></div>
+      <div><dt>Outbound connections</dt><dd>Optional model downloads from Hugging Face and, for talk about a photo, a pinned llama.cpp runtime from GitHub; each is downloaded only after your consent and verified by size and SHA-256. The optional daily update check uses GitHub. No details about your PC, files or browser data are sent.</dd></div>
       <div><dt>Support</dt><dd>Bugs and questions: <a href="https://github.com/nobad-studio/find/issues">GitHub Issues</a>. Security problems: report them privately via <a href="https://github.com/nobad-studio/find/security/advisories/new">private vulnerability reporting</a>. Anything else: <a href="mailto:ludmj99@gmail.com">ludmj99@gmail.com</a>.</dd></div>
     </dl>
   </div>
@@ -351,14 +370,15 @@
     <p class="p-label">FAQ</p>
     <div class="p-head"><h2 id="faqTitle">Questions, answered.</h2><p>Still stuck? <a class="p-link" href="/support/">Support</a> has the rest.</p></div>
     <div class="p-faq">
-      <details><summary>Does anything leave my PC?</summary><div class="a"><p>No. There's no account and no telemetry. The only internet connections are the optional model downloads from Hugging Face, pinned and checked by SHA-256 and each off until you allow it, and the daily update check on GitHub, which sends nothing about you and can be turned off.</p></div></details>
-      <details><summary>Do I need the models?</summary><div class="a"><p>No. Names, the words inside and OCR work without them. Search by meaning needs a one-time model download (from 23 MB); photos by what's in them need 211 or 393 MB, also once.</p></div></details>
+      <details><summary>Does anything leave my PC?</summary><div class="a"><p>No account or telemetry. Optional models come from Hugging Face; talk about a photo may also download its pinned llama.cpp runtime from GitHub after you consent. The optional daily update check uses GitHub. No details about your PC, files or browser data are sent, and browser data stays in your encrypted index.</p></div></details>
+      <details><summary>Do I need the models?</summary><div class="a"><p>No. Names, the words inside and OCR work without them. Meaning search needs a model from 23 MB; photo search uses 211 or 481 MB; talking about a photo uses 520 MB or 1,481 MB. They download only after you choose them.</p></div></details>
+      <details><summary>Does browser search store passwords?</summary><div class="a"><p>No. With your consent, it stores history, bookmarks, downloads and, if enabled, saved-login site names (plus user names where supported; Firefox: site only) in the encrypted index. Password values are never read or decrypted; page contents, cookies and session data are never collected.</p></div></details>
       <details><summary>Why doesn't it need administrator rights?</summary><div class="a"><p>It only searches your own files, so it installs for your account and runs as your normal account, never as admin.</p></div></details>
       <details><summary>Can other people on this PC see my index?</summary><div class="a"><p>The index is encrypted with a key Windows protects for your account (DPAPI). NOBAD Find never indexes other people's profiles.</p></div></details>
       <details><summary>Can it replace Windows Search?</summary><div class="a"><p>Yes, with one click. Windows asks you once, and one click back restores Windows Search.</p></div></details>
       <details><summary>Why does Windows warn when I install it?</summary><div class="a"><p>The installer isn't code-signed yet, so SmartScreen may say "Windows protected your PC". Check the SHA-256 in the <a href="#download">download section</a>, then choose <b>More info</b> → <b>Run anyway</b>.</p></div></details>
       <details><summary>How do I update it?</summary><div class="a"><p>Settings → About → Updates. It checks once a day (or press Check now), and Install downloads the new version, checks it and installs it; your index and settings are kept. From 0.9.2 on this works without any manual step.</p></div></details>
-      <details><summary>Which computers does it run on?</summary><div class="a"><p>Windows 10 and Windows 11.</p></div></details>
+      <details><summary>Which computers does it run on?</summary><div class="a"><p>Windows 10 version 1809 or later and Windows 11.</p></div></details>
     </div>
     <p class="p-small">Windows, File Explorer and the other product names mentioned are trademarks of their owners. NOBAD is independent and not affiliated with, endorsed by or sponsored by any of them.</p>
   </div>

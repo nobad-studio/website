@@ -80,12 +80,12 @@ function fileBridgeValues(manifest) {
   return out;
 }
 
-// NOBAD Find: releases/find/releases.json has the same schema, but may have no release yet. Then every FIND_*
+// NOBAD Find: releases/find/releases.json has the same schema. If it has no current release, every FIND_*
 // placeholder shows the "coming with the first release" state and links to the find-v* GitHub Releases.
 // NOBAD Find has its own repository since 2026-11-20; releases up to 0.8.5 stay in nobad-studio/Nobad-VPN.
 const FIND_REPOS = ["nobad-studio/find", "nobad-studio/Nobad-VPN"];
 const FIND_ALL_RELEASES = "https://github.com/nobad-studio/find/releases";
-const FIND_PLATFORM = "Windows 10 &amp; 11";
+const FIND_PLATFORM = "Windows 10 1809+ &amp; 11";
 
 function findValues(manifest) {
   const releases = Array.isArray(manifest.releases) ? manifest.releases : [];
@@ -115,7 +115,7 @@ function findValues(manifest) {
     throw new Error("releases/find/releases.json: downloadUrl must be this version's NobadFind-Setup .exe on a find-v* GitHub Release");
   }
   const repo = m[1];
-  // Until the first release from nobad-studio/find, "All releases" lists the find-v* releases in Nobad-VPN.
+  // Releases before 0.9.0 are kept in Nobad-VPN; current releases live in the Find repository.
   const allReleases = repo === "nobad-studio/find" ? FIND_ALL_RELEASES : `https://github.com/${repo}/releases?q=find-v`;
   if (cur.notesUrl !== `https://github.com/${repo}/releases/tag/find-v${cur.version}`) {
     throw new Error("releases/find/releases.json: notesUrl must be a find-v* GitHub Release page");

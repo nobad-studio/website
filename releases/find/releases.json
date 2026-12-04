@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
   "product": "nobad-find",
-  "latest": "1.1.1",
+  "latest": "1.2.0",
   "releases": [
+    {
+      "version": "1.2.0",
+      "releaseDate": "2026-12-04",
+      "channel": "stable",
+      "platform": "Windows 10 (1809+) / 11",
+      "architecture": "x64",
+      "summary": "Browser search, measured PC-fit models and Quiet, Balanced or Fast performance.",
+      "downloadUrl": "https://github.com/nobad-studio/find/releases/download/find-v1.2.0/NobadFind-Setup-1.2.0.exe",
+      "notesUrl": "https://github.com/nobad-studio/find/releases/tag/find-v1.2.0",
+      "sha256": "f6a54cfa9bb1972c731b08e34355c03b5ea549ac459254492c7fdffaeca2983e",
+      "size": "46.0 MB"
+    },
     {
       "version": "1.1.1",
       "releaseDate": "2026-11-23",

@@ -24,7 +24,8 @@ npm run build
 Review the diff, commit and push `main`; Cloudflare deploys it. Check `/build.json` shows your commit.
 
 ## Publishing a NOBAD Find release
-NOBAD Find is released from `nobad-studio/Nobad-VPN` with a `find-v*` tag (`find-release.yml`). If
+NOBAD Find is released from [`nobad-studio/find`](https://github.com/nobad-studio/find) with a `find-v*` tag
+(`.github/workflows/find-release.yml`). If
 `releases/find/releases.json` lists no release, the site shows "Coming with the first release". After the GitHub
 Release is published:
 ```

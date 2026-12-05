@@ -100,8 +100,14 @@
         <li><b>The index is encrypted</b> (SQLCipher), with a key protected by Windows for your account (DPAPI).</li>
         <li><b>Runs as your normal account, never as admin.</b> It never indexes other people's profiles, Windows
         itself, AppData, or secret material such as .ssh folders, key files and password-manager folders.</li>
-        <li><b>Its only internet connections</b> are two optional model downloads from Hugging Face (search by meaning,
-        23 MB; photos by what's in them, about 211 MB), pinned and checked by SHA-256, each off until you allow it.</li>
+        <li><b>Browser search is separate and optional.</b> With your consent, history, bookmarks, downloads and
+        saved-login site names (plus user names where supported; Firefox provides the site only) stay in the encrypted
+        index. Password values, page contents, cookies and session data are never read. Turn it off or choose Clear
+        browser data to remove what it read.</li>
+        <li><b>Its only internet connections</b> are optional model downloads from Hugging Face, a pinned llama.cpp
+        runtime from GitHub when you choose a talk model that needs it, and the optional daily GitHub update check.
+        Downloads happen only after consent and are checked by size and SHA-256. No details about your PC, files or
+        browser data are sent.</li>
       </ul>
     </section>
 

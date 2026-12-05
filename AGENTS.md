@@ -3,8 +3,11 @@
 This repo is `nobad-studio/website`: the NOBAD website, built by `npm run build` into `public/` (untracked) and
 deployed by Cloudflare Workers Builds (Worker `nobad-platform`) from `main`. Read [README.md](README.md) first.
 
-- The apps, their release workflows and the shared AI memory live in
-  [`nobad-studio/Nobad-VPN`](https://github.com/nobad-studio/Nobad-VPN) (`AGENTS.md`, `docs/ai/memory.md`). Read its memory for
+- NOBAD VPN and its release workflow live in
+  [`nobad-studio/Nobad-VPN`](https://github.com/nobad-studio/Nobad-VPN); NOBAD Find and its release workflow live in
+  [`nobad-studio/find`](https://github.com/nobad-studio/find); NOBAD File Bridge lives in
+  [`nobad-studio/file-bridge`](https://github.com/nobad-studio/file-bridge).
+- Shared AI memory lives in [`nobad-studio/memory`](https://github.com/nobad-studio/memory). Read its `INDEX.md` for
   website decisions (style, product names, "Built in the open").
 - CSP: no inline scripts. Untrusted data (release manifest, network) is always escaped before it reaches HTML.
 - `releases/vpn/releases.json` is updated only by `scripts/publish_vpn_release.py` after a CI release, with the

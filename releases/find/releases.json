@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
   "product": "nobad-find",
-  "latest": "1.3.3",
+  "latest": "1.3.4",
   "releases": [
+    {
+      "version": "1.3.4",
+      "releaseDate": "2026-12-08",
+      "channel": "stable",
+      "platform": "Windows 10 (1809+) / 11",
+      "architecture": "x64",
+      "summary": "Rounded shortcut corners, idle models released during manual and automatic pauses, and an engine restart button.",
+      "downloadUrl": "https://github.com/nobad-studio/find/releases/download/find-v1.3.4/NobadFind-Setup-1.3.4.exe",
+      "notesUrl": "https://github.com/nobad-studio/find/releases/tag/find-v1.3.4",
+      "sha256": "4fb7f1425008b3f8c392e69b87e34d87a6d543aa381e18586f139a44ef69e708",
+      "size": "46.0 MB"
+    },
     {
       "version": "1.3.3",
       "releaseDate": "2026-12-08",

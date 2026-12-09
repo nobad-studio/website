@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
   "product": "nobad-find",
-  "latest": "1.3.4",
+  "latest": "1.3.5",
   "releases": [
+    {
+      "version": "1.3.5",
+      "releaseDate": "2026-12-09",
+      "channel": "stable",
+      "platform": "Windows 10 (1809+) / 11",
+      "architecture": "x64",
+      "summary": "Smooth, see-through shortcut corners, more room for scrolling results, and larger photo previews.",
+      "downloadUrl": "https://github.com/nobad-studio/find/releases/download/find-v1.3.5/NobadFind-Setup-1.3.5.exe",
+      "notesUrl": "https://github.com/nobad-studio/find/releases/tag/find-v1.3.5",
+      "sha256": "d8e72da89451e7976477a4ce7d606e461cc26c5811ce46ec3e57d5f8efe6f82f",
+      "size": "46.0 MB"
+    },
     {
       "version": "1.3.4",
       "releaseDate": "2026-12-08",
